@@ -12,7 +12,7 @@ I'm on a mission to craft apps that solve real-world local problems and make tec
 - 📫 How to reach me **suryaamirtharaj72@gmail.com**
 - 🎯 Currently learning **Kotlin** for Android app development
 - 🌱 Exploring **Full Stack Development** and **Machine Learning**
-- 🎮 Fun fact: I love building both useful apps AND chaotic games!
+- 🎮 Fun fact: I love building both useful apps loves to explore AI stuffs
 
 ---
 
