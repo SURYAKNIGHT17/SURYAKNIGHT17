@@ -13,6 +13,7 @@ I'm on a mission to craft apps that solve real-world local problems and make tec
 - 🎯 Currently learning **Kotlin** for Android app development
 - 🌱 Exploring **Full Stack Development** and **Machine Learning**
 - 🎮 Fun fact: I love building both useful apps loves to explore AI stuffs
+- (❁´◡`❁) - Hate the Fact DSA is too forced and made to look hard instead of said as Logic essential to have...
 
 ---
 
