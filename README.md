@@ -38,7 +38,7 @@ I'm on a mission to craft apps that solve real-world local problems and make tec
 - **Frontend:** HTML/CSS | React (learning)
 - **Backend:** Python scripting | Java
 - **Database:** MySQL | SQLite
-- **Game Dev:** Unity Engine (2D games)
+- **Game Dev:** Unity Engine (2D games) | Godot [Experimented and tried to make games]
 - **Tools:** Git | Canva (design)
 
 ---
